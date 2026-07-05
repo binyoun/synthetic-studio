@@ -1,4 +1,10 @@
-# Synthetic Studio
+# Synthetic Studio (moved)
+
+This repo moved into [BY Studio](https://github.com/binyoun/by-studio) as its `ai-trends/` section: https://binyoun.github.io/by-studio/ai-trends/index.html
+
+The content below is left for history. `index.html` here now just redirects to the new location.
+
+---
 
 A sourced field guide to how AI image generation is being integrated into commercial photography for websites and social media, 2025/2026, across five categories: portrait, product, food, lifestyle, fashion.
 
